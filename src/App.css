@@ -52,8 +52,8 @@
   height: 400px;
   width: 300px;
   border: 1px solid black;
-
-  box-shadow: -5px -5px 10px rgba(0, 0, 0, 0.837), 5px 5px 10px blue;
+box-shadow: -5px -5px 10px rgba(0, 0, 0, 0.837), 5px 5px 10px blue;
+border-radius: 10px;
 }
 h1 {
   text-align: center;
